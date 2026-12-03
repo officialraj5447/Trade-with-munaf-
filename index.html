@@ -8,7 +8,7 @@
 <title>Telugu Trader Munaaf | Official Channel</title>
 <meta name="description" content="Join Telugu Trader Munaaf Official Telegram Channel">
 
-<!-- META PIXEL CODE -->
+<!-- META PIXEL -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -34,7 +34,7 @@ fbq('track', 'PageView');
 <img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1687967942870719&ev=PageView&noscript=1"/>
 </noscript>
-<!-- END META PIXEL CODE -->
+<!-- END META PIXEL -->
 
 <style>
 * {
@@ -387,30 +387,29 @@ h1 {
 
 </main>
 
-<!-- META PIXEL EVENT TRACKING -->
+<!-- META BUTTON EVENTS -->
 <script>
-const joinButton = document.getElementById("joinTelegram");
+(function () {
+    const button = document.getElementById("joinTelegram");
 
-if (joinButton) {
-    joinButton.addEventListener("click", function () {
+    if (!button) return;
 
-        if (typeof fbq === "function") {
+    button.addEventListener("click", function () {
 
-            // Standard Lead Event
-            fbq("track", "Lead");
-
-            // Standard Subscribe Event
-            fbq("track", "Subscribe");
-
-            // Custom Telegram Click Event
-            fbq("trackCustom", "JoinTelegramClick");
-
-            console.log("Meta Events Fired: Lead, Subscribe, JoinTelegramClick");
+        if (typeof window.fbq !== "function") {
+            console.error("Meta Pixel is not loaded");
+            return;
         }
 
+        window.fbq("track", "Lead");
+        window.fbq("track", "Subscribe");
+        window.fbq("trackCustom", "JoinTelegramClick");
+
+        console.log("Lead, Subscribe and JoinTelegramClick sent");
     });
-}
+})();
 </script>
+
 <!-- COUNTDOWN TIMER -->
 <script>
 let remaining = 165;
