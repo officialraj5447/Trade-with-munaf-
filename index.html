@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Telugu Trader Munaaf | Official Channel</title>
 <meta name="description" content="Join Telugu Trader Munaaf Official Telegram Channel">
 
@@ -16,59 +17,65 @@
 
 body {
   min-height: 100vh;
-  background: #090602;
+  background:
+    radial-gradient(circle at top, #211600 0%, #090603 48%, #050403 100%);
   font-family: Arial, Helvetica, sans-serif;
   color: #fff;
   display: flex;
   justify-content: center;
-  padding: 25px 14px;
+  align-items: flex-start;
+  padding: 28px 14px;
 }
 
-.page {
+.card {
   width: 100%;
-  max-width: 680px;
+  max-width: 660px;
   min-height: 100vh;
-  border: 2px solid rgba(232, 174, 48, 0.48);
-  border-radius: 38px;
-  background: linear-gradient(160deg, #100b05, #080502);
-  box-shadow: 0 0 35px rgba(226, 164, 32, 0.12);
-  padding: 55px 48px 40px;
+  border: 2px solid #8b641d;
+  border-radius: 42px;
+  background: rgba(10, 7, 3, 0.96);
+  box-shadow: 0 0 35px rgba(255, 174, 0, 0.12);
+  padding: 55px 42px 45px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
-  overflow: hidden;
 }
 
 .profile-wrap {
   width: 225px;
   height: 225px;
-  margin: 0 auto 32px;
   border-radius: 50%;
   padding: 6px;
-  border: 3px solid #f3b52d;
-  box-shadow: 0 0 28px rgba(255, 183, 35, 0.28);
+  border: 5px solid #f5b51b;
+  box-shadow: 0 0 28px rgba(255, 177, 0, 0.35);
+  margin-bottom: 34px;
+  overflow: hidden;
+  background: #130d02;
 }
 
-.profile-img {
+.profile-wrap img {
+  display: block;
   width: 100%;
   height: 100%;
-  display: block;
   border-radius: 50%;
   object-fit: cover;
-  border: 2px solid #f6c34b;
+  object-position: center;
 }
 
 h1 {
+  color: #f3b83e;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(38px, 7vw, 65px);
+  font-size: clamp(39px, 8vw, 66px);
   font-weight: 500;
   line-height: 1.08;
-  color: #f4b83e;
-  margin-bottom: 26px;
-  text-shadow: 0 0 18px rgba(244, 184, 62, 0.15);
+  margin-bottom: 25px;
+  text-shadow: 0 0 15px rgba(255, 177, 0, 0.15);
 }
 
 .subtitle {
-  color: #c49b5e;
-  font-size: 21px;
+  color: #c5a16a;
+  font-size: 22px;
   font-weight: 700;
   letter-spacing: 6px;
   margin-bottom: 42px;
@@ -77,18 +84,19 @@ h1 {
 .join-btn {
   width: 100%;
   min-height: 112px;
+  border-radius: 17px;
+  background: linear-gradient(110deg, #ffbd19, #e99a12);
+  color: #100b02;
+  text-decoration: none;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 22px;
-  border-radius: 17px;
-  background: linear-gradient(110deg, #ffbd24, #e99b13);
-  color: #100900;
-  text-decoration: none;
-  font-size: 30px;
+  gap: 25px;
+  font-size: 31px;
   font-weight: 800;
-  box-shadow: 0 12px 30px rgba(255, 176, 22, 0.22);
+  box-shadow: 0 12px 30px rgba(255, 174, 0, 0.23);
   transition: transform .2s ease;
+  margin-bottom: 45px;
 }
 
 .join-btn:active {
@@ -101,96 +109,110 @@ h1 {
 }
 
 .features {
-  margin-top: 60px;
-  text-align: left;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+  margin-bottom: 45px;
 }
 
 .feature {
   display: flex;
   align-items: center;
-  gap: 24px;
-  margin-bottom: 28px;
-  color: #f4eee5;
-  font-size: 24px;
-  font-weight: 700;
+  gap: 22px;
+  text-align: left;
 }
 
 .feature-icon {
-  width: 65px;
-  height: 65px;
-  min-width: 65px;
-  border: 2px solid #a77b31;
+  width: 64px;
+  height: 64px;
+  min-width: 64px;
+  border: 2px solid #9d742d;
   border-radius: 50%;
-  color: #eeb43b;
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
+  color: #f3b83e;
   font-size: 31px;
+  box-shadow: 0 0 12px rgba(255, 177, 0, .10);
+}
+
+.feature-text {
+  color: #f1eee8;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.3;
 }
 
 .timer {
   display: flex;
-  justify-content: center;
   align-items: center;
-  gap: 22px;
-  margin-top: 45px;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 18px;
 }
 
-.timer-box {
+.time-box {
   width: 136px;
   height: 136px;
-  background: linear-gradient(135deg, #ffc32c, #e99b13);
   border-radius: 25px;
-  color: #160d02;
+  background: linear-gradient(140deg, #ffc329, #e99a12);
+  color: #160e02;
   display: flex;
   flex-direction: column;
-  align-items: center;
   justify-content: center;
-  box-shadow: 0 8px 25px rgba(255, 179, 28, .15);
+  align-items: center;
+  box-shadow: 0 8px 22px rgba(255, 174, 0, .18);
 }
 
-.timer-number {
+.time-number {
   font-family: Georgia, serif;
-  font-size: 43px;
+  font-size: 48px;
+  line-height: 1.1;
 }
 
-.timer-label {
+.time-label {
   font-size: 17px;
   font-weight: 800;
-  margin-top: 5px;
-  letter-spacing: 2px;
+  margin-top: 7px;
 }
 
-.timer-colon {
-  color: #eeb43b;
-  font-size: 45px;
+.colon {
+  color: #f3b83e;
+  font-size: 48px;
   font-weight: bold;
 }
 
-.join-fast {
-  color: #c9a36a;
-  font-size: 24px;
+.timer-caption {
+  color: #c9a875;
+  font-family: Georgia, serif;
+  font-size: 25px;
   font-style: italic;
-  margin-top: 22px;
+  margin-bottom: 55px;
 }
 
 .quote {
-  color: #a99b86;
-  font-size: 21px;
+  color: #b9aa91;
+  font-family: Georgia, serif;
+  font-size: 22px;
   font-style: italic;
   line-height: 1.6;
-  margin-top: 55px;
+  max-width: 480px;
 }
 
-@media(max-width: 480px) {
-  .page {
-    padding: 42px 28px 35px;
-    border-radius: 30px;
+@media(max-width:480px) {
+  body {
+    padding: 16px 10px;
+  }
+
+  .card {
+    padding: 48px 24px 38px;
+    border-radius: 32px;
   }
 
   .profile-wrap {
-    width: 205px;
-    height: 205px;
+    width: 190px;
+    height: 190px;
     margin-bottom: 30px;
   }
 
@@ -201,13 +223,14 @@ h1 {
   .subtitle {
     font-size: 15px;
     letter-spacing: 4px;
-    margin-bottom: 38px;
+    margin-bottom: 36px;
   }
 
   .join-btn {
     min-height: 90px;
-    font-size: 24px;
-    gap: 16px;
+    font-size: 23px;
+    gap: 17px;
+    margin-bottom: 38px;
   }
 
   .telegram-icon {
@@ -215,38 +238,31 @@ h1 {
   }
 
   .features {
-    margin-top: 48px;
-  }
-
-  .feature {
-    font-size: 19px;
-    gap: 18px;
-    margin-bottom: 25px;
+    gap: 24px;
+    margin-bottom: 40px;
   }
 
   .feature-icon {
-    width: 58px;
-    height: 58px;
-    min-width: 58px;
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
     font-size: 27px;
   }
 
-  .timer {
-    gap: 15px;
-    margin-top: 40px;
+  .feature-text {
+    font-size: 18px;
   }
 
-  .timer-box {
-    width: 118px;
-    height: 125px;
-    border-radius: 22px;
+  .time-box {
+    width: 112px;
+    height: 120px;
   }
 
-  .timer-number {
-    font-size: 38px;
+  .time-number {
+    font-size: 42px;
   }
 
-  .join-fast {
+  .timer-caption {
     font-size: 21px;
   }
 
@@ -259,26 +275,25 @@ h1 {
 
 <body>
 
-<main class="page">
+<main class="card">
 
-  <!-- PROFILE PHOTO / LOGO -->
   <div class="profile-wrap">
     <img
-      <img
-  src="https://raw.githubusercontent.com/officialraj5447/Trade-with-munaf-/main/profile.jpg"
-  alt="Telugu Trader Munaaf Profile"
-  class="profile-img"
->
+      src="https://raw.githubusercontent.com/officialraj5447/Trade-with-munaf-/main/Analysis%20output%201.png"
+      alt="Telugu Trader Munaaf Profile"
+      onerror="this.onerror=null;this.src='https://github.com/officialraj5447/Trade-with-munaf-/raw/refs/heads/main/Analysis%20output%201.png';"
+    >
   </div>
 
-  <!-- CHANNEL NAME -->
-  <h1>Telugu Trader<br>Munaaf</h1>
+  <h1>
+    Telugu Trader<br>
+    Munaaf
+  </h1>
 
   <div class="subtitle">
     NIFTY · BANKNIFTY · SENSEX
   </div>
 
-  <!-- TELEGRAM BUTTON -->
   <a
     href="https://t.me/+fhhRRbGQA0E5ZmY9"
     class="join-btn"
@@ -290,51 +305,75 @@ h1 {
     <span>JOIN CHANNEL</span>
   </a>
 
-  <!-- FEATURES -->
   <section class="features">
 
     <div class="feature">
       <div class="feature-icon">✓</div>
-      <span>DAILY CALLS AVAILABLE</span>
+      <div class="feature-text">DAILY CALLS AVAILABLE</div>
     </div>
 
     <div class="feature">
       <div class="feature-icon">☆</div>
-      <span>95% ACCURACY CONFIRM</span>
+      <div class="feature-text">95% ACCURACY CONFIRM</div>
     </div>
 
     <div class="feature">
       <div class="feature-icon">◎</div>
-      <span>6 YEAR EXPERIENCE</span>
+      <div class="feature-text">6 YEAR EXPERIENCE</div>
     </div>
 
   </section>
 
-  <!-- TIMER DISPLAY -->
   <div class="timer">
 
-    <div class="timer-box">
-      <span class="timer-number">02</span>
-      <span class="timer-label">MIN</span>
+    <div class="time-box">
+      <div class="time-number" id="minutes">02</div>
+      <div class="time-label">MIN</div>
     </div>
 
-    <span class="timer-colon">:</span>
+    <div class="colon">:</div>
 
-    <div class="timer-box">
-      <span class="timer-number">45</span>
-      <span class="timer-label">SEC</span>
+    <div class="time-box">
+      <div class="time-number" id="seconds">45</div>
+      <div class="time-label">SEC</div>
     </div>
 
   </div>
 
-  <p class="join-fast">So join fast guys...</p>
+  <div class="timer-caption">
+    So join fast guys...
+  </div>
 
   <p class="quote">
-    "Good intentions and honesty<br>
-    lead to success."
+    “Good intentions and honest efforts<br>
+    lead to success.”
   </p>
 
 </main>
+
+<script>
+let remaining = 165;
+
+function updateTimer() {
+  const minutes = Math.floor(remaining / 60);
+  const seconds = remaining % 60;
+
+  document.getElementById("minutes").textContent =
+    String(minutes).padStart(2, "0");
+
+  document.getElementById("seconds").textContent =
+    String(seconds).padStart(2, "0");
+
+  if (remaining > 0) {
+    remaining--;
+  } else {
+    remaining = 165;
+  }
+}
+
+updateTimer();
+setInterval(updateTimer, 1000);
+</script>
 
 </body>
 </html>
