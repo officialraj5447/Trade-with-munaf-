@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telugu Trader Munaaf</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #080502;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #f8f0e4;
+  display: flex;
+  justify-content: center;
+  padding: 25px 12px;
+}
+
+.container {
+  width: 100%;
+  max-width: 660px;
+  min-height: 100vh;
+  background: linear-gradient(145deg, #100a04, #090603);
+  border: 2px solid #8d6827;
+  border-radius: 30px;
+  padding: 55px 45px 45px;
+  text-align: center;
+  box-shadow: 0 0 35px rgba(255, 181, 35, 0.10);
+}
+
+.profile {
+  width: 225px;
+  height: 225px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #f5b72c;
+  box-shadow: 0 0 25px rgba(255, 183, 38, .35);
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(42px, 8vw, 65px);
+  line-height: 1.08;
+  font-weight: 500;
+  color: #f8bd43;
+  margin-bottom: 28px;
+}
+
+.subtitle {
+  color: #c49a60;
+  font-size: 23px;
+  letter-spacing: 7px;
+  font-weight: 700;
+  margin-bottom: 42px;
+}
+
+.join-btn {
+  width: 100%;
+  min-height: 112px;
+  background: linear-gradient(110deg, #ffc21d, #e99413);
+  color: #160d03;
+  text-decoration: none;
+  border-radius: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  font-size: 30px;
+  font-weight: 800;
+  box-shadow: 0 0 30px rgba(255, 183, 35, .22);
+  transition: .2s ease;
+}
+
+.join-btn:active {
+  transform: scale(.97);
+}
+
+.telegram-icon {
+  font-size: 42px;
+  transform: rotate(-15deg);
+}
+
+.features {
+  margin-top: 62px;
+  text-align: left;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.feature-icon {
+  width: 64px;
+  height: 64px;
+  min-width: 64px;
+  border: 2px solid #a77c35;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f4bd4d;
+  font-size: 29px;
+}
+
+.feature-text {
+  font-size: 25px;
+  font-weight: 700;
+  color: #f2eee8;
+}
+
+.timer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.time-box {
+  width: 136px;
+  height: 136px;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #ffc21d, #e99b16);
+  color: #1b1005;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 20px rgba(255, 183, 35, .13);
+}
+
+.time-number {
+  font-family: Georgia, serif;
+  font-size: 43px;
+}
+
+.time-label {
+  font-size: 17px;
+  font-weight: 800;
+  margin-top: 7px;
+  letter-spacing: 2px;
+}
+
+.colon {
+  font-size: 45px;
+  color: #eeb53f;
+}
+
+.timer-caption {
+  color: #c6a477;
+  font-size: 24px;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+.quote {
+  color: #b7a58d;
+  font-size: 20px;
+  line-height: 1.6;
+  font-style: italic;
+  margin-top: 48px;
+}
+
+@media(max-width:480px) {
+  body {
+    padding: 12px 9px;
+  }
+
+  .container {
+    padding: 42px 25px 35px;
+    border-radius: 25px;
+  }
+
+  .profile {
+    width: 190px;
+    height: 190px;
+  }
+
+  h1 {
+    font-size: 43px;
+  }
+
+  .subtitle {
+    font-size: 15px;
+    letter-spacing: 4px;
+  }
+
+  .join-btn {
+    min-height: 90px;
+    font-size: 23px;
+    gap: 17px;
+  }
+
+  .telegram-icon {
+    font-size: 34px;
+  }
+
+  .feature {
+    gap: 18px;
+    margin-bottom: 25px;
+  }
+
+  .feature-icon {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    font-size: 25px;
+  }
+
+  .feature-text {
+    font-size: 19px;
+  }
+
+  .time-box {
+    width: 112px;
+    height: 112px;
+  }
+
+  .time-number {
+    font-size: 37px;
+  }
+
+  .timer-caption {
+    font-size: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+  <img
+    src="profile.jpg"
+    alt="Telugu Trader Munaaf"
+    class="profile"
+  >
+
+  <h1>Telugu Trader<br>Munaaf</h1>
+
+  <div class="subtitle">
+    NIFTY · BANKNIFTY · SENSEX
+  </div>
+
+  <a
+    href="https://t.me/+fhhRRbGQA0E5ZmY9"
+    class="join-btn"
+    target="_blank"
+    rel="noopener noreferrer"
+    id="joinTelegram"
+  >
+    <span class="telegram-icon">➤</span>
+    <span>JOIN CHANNEL</span>
+  </a>
+
+  <section class="features">
+
+    <div class="feature">
+      <div class="feature-icon">⊙</div>
+      <div class="feature-text">DAILY CALLS AVAILABLE</div>
+    </div>
+
+    <div class="feature">
+      <div class="feature-icon">☆</div>
+      <div class="feature-text">95% ACCURACY CONFIRM</div>
+    </div>
+
+    <div class="feature">
+      <div class="feature-icon">◎</div>
+      <div class="feature-text">6 YEAR EXPERIENCE</div>
+    </div>
+
+  </section>
+
+  <div class="timer">
+
+    <div class="time-box">
+      <div class="time-number" id="minutes">02</div>
+      <div class="time-label">MIN</div>
+    </div>
+
+    <div class="colon">:</div>
+
+    <div class="time-box">
+      <div class="time-number" id="seconds">45</div>
+      <div class="time-label">SEC</div>
+    </div>
+
+  </div>
+
+  <div class="timer-caption">
+    So join fast guys...
+  </div>
+
+  <div class="quote">
+    “Good intentions and honest efforts<br>
+    lead to success.”
+  </div>
+
+</main>
+
+<script>
+let remaining = 165;
+
+function updateTimer() {
+  const minutes = Math.floor(remaining / 60);
+  const seconds = remaining % 60;
+
+  document.getElementById("minutes").textContent =
+    String(minutes).padStart(2, "0");
+
+  document.getElementById("seconds").textContent =
+    String(seconds).padStart(2, "0");
+
+  if (remaining > 0) {
+    remaining--;
+  } else {
+    remaining = 165;
+  }
+}
+
+updateTimer();
+setInterval(updateTimer, 1000);
+</script>
+
+</body>
+</html>
