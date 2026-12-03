@@ -387,34 +387,30 @@ h1 {
 
 </main>
 
-<!-- TELEGRAM BUTTON EVENT TRACKING -->
+<!-- META PIXEL EVENT TRACKING -->
 <script>
-document.addEventListener("DOMContentLoaded", function() {
+const joinButton = document.getElementById("joinTelegram");
 
-  const button = document.getElementById("joinTelegram");
+if (joinButton) {
+    joinButton.addEventListener("click", function () {
 
-  if (!button) return;
+        if (typeof fbq === "function") {
 
-  button.addEventListener("click", function() {
+            // Standard Lead Event
+            fbq("track", "Lead");
 
-    if (typeof fbq === "function") {
+            // Standard Subscribe Event
+            fbq("track", "Subscribe");
 
-      // Standard Meta Lead Event
-      fbq("track", "Lead");
+            // Custom Telegram Click Event
+            fbq("trackCustom", "JoinTelegramClick");
 
-      // Standard Meta Subscribe Event
-      fbq("track", "Subscribe");
+            console.log("Meta Events Fired: Lead, Subscribe, JoinTelegramClick");
+        }
 
-      // Custom Telegram Button Click Event
-      fbq("trackCustom", "JoinTelegramClick");
-
-    }
-
-  });
-
-});
+    });
+}
 </script>
-
 <!-- COUNTDOWN TIMER -->
 <script>
 let remaining = 165;
