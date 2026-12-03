@@ -8,6 +8,34 @@
 <title>Telugu Trader Munaaf | Official Channel</title>
 <meta name="description" content="Join Telugu Trader Munaaf Official Telegram Channel">
 
+<!-- META PIXEL CODE -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;
+n.push=n;
+n.loaded=!0;
+n.version='2.0';
+n.queue=[];
+t=b.createElement(e);
+t.async=!0;
+t.src=v;
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)
+}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '1687967942870719');
+fbq('track', 'PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1687967942870719&ev=PageView&noscript=1"/>
+</noscript>
+<!-- END META PIXEL CODE -->
+
 <style>
 * {
   margin: 0;
@@ -17,8 +45,7 @@
 
 body {
   min-height: 100vh;
-  background:
-    radial-gradient(circle at top, #211600 0%, #090603 48%, #050403 100%);
+  background: radial-gradient(circle at top, #211600 0%, #090603 48%, #050403 100%);
   font-family: Arial, Helvetica, sans-serif;
   color: #fff;
   display: flex;
@@ -200,6 +227,13 @@ h1 {
   max-width: 480px;
 }
 
+.risk-note {
+  color: #8d806b;
+  font-size: 12px;
+  line-height: 1.5;
+  margin-top: 35px;
+}
+
 @media(max-width:480px) {
   body {
     padding: 16px 10px;
@@ -325,7 +359,6 @@ h1 {
   </section>
 
   <div class="timer">
-
     <div class="time-box">
       <div class="time-number" id="minutes">02</div>
       <div class="time-label">MIN</div>
@@ -337,7 +370,6 @@ h1 {
       <div class="time-number" id="seconds">45</div>
       <div class="time-label">SEC</div>
     </div>
-
   </div>
 
   <div class="timer-caption">
@@ -349,8 +381,41 @@ h1 {
     lead to success.”
   </p>
 
+  <p class="risk-note">
+    Trading involves market risk. Accuracy or profits are not guaranteed.
+  </p>
+
 </main>
 
+<!-- TELEGRAM BUTTON EVENT TRACKING -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+  const button = document.getElementById("joinTelegram");
+
+  if (!button) return;
+
+  button.addEventListener("click", function() {
+
+    if (typeof fbq === "function") {
+
+      // Standard Meta Lead Event
+      fbq("track", "Lead");
+
+      // Standard Meta Subscribe Event
+      fbq("track", "Subscribe");
+
+      // Custom Telegram Button Click Event
+      fbq("trackCustom", "JoinTelegramClick");
+
+    }
+
+  });
+
+});
+</script>
+
+<!-- COUNTDOWN TIMER -->
 <script>
 let remaining = 165;
 
@@ -364,11 +429,7 @@ function updateTimer() {
   document.getElementById("seconds").textContent =
     String(seconds).padStart(2, "0");
 
-  if (remaining > 0) {
-    remaining--;
-  } else {
-    remaining = 165;
-  }
+  remaining = remaining > 0 ? remaining - 1 : 165;
 }
 
 updateTimer();
